@@ -1,3 +1,4 @@
+Hey who ever is looking at this and saying "why would someone make a digital clock using react", i was just trying out the react hooks okh!!
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
